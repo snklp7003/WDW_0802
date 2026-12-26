@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Breakpoints</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 40px;
+      background-color: #ffffff;
+      color: #111111;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .box {
+      flex: 1;
+      max-width: 300px;
+      height: 150px;
+      background-color: #bdbdbd;
+      border: 1.5px solid #333333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 24px;
+    }
+
+    /* Tablet breakpoint */
+    @media (max-width: 768px) {
+      .container {
+        flex-wrap: wrap;
+      }
+
+      .box {
+        flex: 1 1 45%;
+        max-width: none;
+      }
+    }
+
+    /* Mobile breakpoint */
+    @media (max-width: 480px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .box {
+        width: 100%;
+        flex: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>My Learning Website</h1>
+
+  <div class="container">
+    <div class="box">HTML</div>
+    <div class="box">CSS</div>
+    <div class="box">JavaScript</div>
+  </div>
+</body>
+</html>
