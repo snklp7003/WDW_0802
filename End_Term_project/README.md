@@ -9,7 +9,7 @@ A student-focused e-commerce website for hostel and college essentials.
 ## 🛠️ Technologies Used
 - HTML
 - CSS
-- JavaScript
+
 
 ## 👨‍💻 Developer
 Sankalp
